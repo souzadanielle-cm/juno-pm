@@ -6,7 +6,9 @@
 
 _The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
 
-No public share URL yet. The working prototype is in this folder: [Juno Feature Request Alert.html](./Juno%20Feature%20Request%20Alert.html). Download it and open it in any browser. Click **View customer dashboard** to move from the alert to the dashboard, and **Back to alert** to return.
+**https://souzadanielle-cm.github.io/juno-pm/02-prototype/**
+
+The same prototype is also in this folder as [Juno Feature Request Alert.html](./Juno%20Feature%20Request%20Alert.html) if you'd rather download it and open it in a browser. Click **View customer dashboard** to move from the alert to the dashboard, and **Back to alert** to return.
 
 All accounts, figures and requests in the prototype are hypothetical sample data.
 
